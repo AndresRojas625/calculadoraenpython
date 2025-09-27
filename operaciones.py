@@ -1,10 +1,12 @@
 # Procedimientos y funciones
 #a y b son parametros
 def suma(a,b):
-    return a+b
+    r= a+b
+    return r
 
 def resta (a,b):
-    return a-b
+    r= a-b
+    return r
 
 def multiplicacion(a,b):
     return a*b
